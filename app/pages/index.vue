@@ -17,17 +17,17 @@ const menuOpen = ref(false)
 
 const features = [
   {
-    icon: '🚀',
+    icon: 'i-carbon:ibm-cloud-security',
     title: '关注 IP 质量',
     description: '重视 IP 历史与使用环境，降低潜在滥用风险。'
   },
   {
-    icon: '🚀',
+    icon: 'i-carbon:user-multiple',
     title: '控制共享规模',
     description: '小规模用户共享，避免过度拥挤和资源争用。'
   },
   {
-    icon: '🚀',
+    icon: 'i-carbon:logo-sketch',
     title: '独享节点方案',
     description: '需要更高隔离性的用户，可以选择独享节点。'
   }
@@ -162,7 +162,9 @@ const plans = [
         <div class="grid gap-6 md:grid-cols-3">
           <div v-for="item in features" :key="item.title"
             class="rounded-2xl border border-slate-200 bg-white p-8 transition hover:-translate-y-1 hover:shadow-lg">
-            <component :is="item.icon" class="h-10 w-10 text-green-600" />
+            <!-- <component :is="item.icon" class="h-10 w-10 text-green-600" /> -->
+            <span :class="item.icon" class=" inline-block h-10 w-10 text-green-600" />
+           <!-- <span class="i-carbon:rocket inline-block text-2xl text-green-600" /> -->
             <h3 class="mt-7 text-xl font-bold">{{ item.title }}</h3>
             <p class="mt-3 leading-7 text-slate-500">
               {{ item.description }}

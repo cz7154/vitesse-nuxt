@@ -1,6 +1,8 @@
 
 <script setup>
 import { siteConfig } from '~/config/site'
+import { ref } from 'vue'
+const menuOpen = ref(false)
 </script>
 
 <template>
@@ -26,13 +28,15 @@ import { siteConfig } from '~/config/site'
           </a>
           <a href="#plans"
             class="rounded-xl bg-green-600 px-6 py-3 text-sm font-semibold text-white hover:bg-green-700">
-            立即体验 <ArrowRight class="ml-1 inline h-4 w-4" />
+            立即体验
           </a>
         </div>
 
         <button class="md:hidden" @click="menuOpen = !menuOpen">
-          <X v-if="menuOpen" />
-          <Menu v-else />
+          <!-- <X v-if="menuOpen" />
+          <Menu v-else /> -->
+          <div class="i-carbon:menu"  />
+          <!-- <span   inline-block h-10 w-10 text-green-600 /> -->
         </button>
       </div>
 

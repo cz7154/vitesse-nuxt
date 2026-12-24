@@ -1,12 +1,11 @@
 
 <script setup lang="ts">
 
-import { ref } from 'vue'
-const menuOpen = ref(false)
+
 
 const features = [
   {
-    icon: '🚀',
+    icon: 'i-carbon:rocket',
     title: '关注 IP 质量',
     description: '重视 IP 历史与使用环境，降低潜在滥用风险。'
   },
@@ -151,8 +150,9 @@ const plans = [
         <div class="grid gap-6 md:grid-cols-3">
           <div v-for="item in features" :key="item.title"
             class="rounded-2xl border border-slate-200 bg-white p-8 transition hover:-translate-y-1 hover:shadow-lg">
-            <component :is="item.icon" class="h-10 w-10 text-green-600" />
-            <h3 class="mt-7 text-xl font-bold">{{ item.title }}</h3>
+            <!-- <component :is="item.icon" class="h-10 w-10 text-green-600" /> -->
+            <span i-twemoji:waving-hand   />
+            <h3 class="mt-7 text-xl font-bold">{{ item.title }}11</h3>
             <p class="mt-3 leading-7 text-slate-500">
               {{ item.description }}
             </p>
