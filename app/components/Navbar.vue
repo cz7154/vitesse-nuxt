@@ -10,7 +10,7 @@ import { siteConfig } from '~/config/site'
       <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
 
         <a href="#" class="flex items-center gap-2">
-          <ShieldCheck class="h-8 w-8 text-green-600" />
+          <img class="h-8 w-8 text-green-600" src="/assets/logo/appicon.png">
           <span class="text-2xl font-bold tracking-tight">{{ siteConfig.name }}</span>
         </a>
 
