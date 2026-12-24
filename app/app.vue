@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { useHead } from '#app'
 import { NuxtLayout, NuxtPage, VitePwaManifest } from '#components'
-import { appName } from '~/constants'
+import { appName,appDescription } from '~/constants'
 
 useHead({
-  title: appName,
+  title: appDescription,
 })
 </script>
 
